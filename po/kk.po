@@ -47,7 +47,7 @@ msgstr "Қуатты басқару"
 
 #: panel-plugin/indicator-dialog.c:51
 msgid "Application Menus (Global Menu)"
-msgstr "Қолданба мәзірлері (Глобалды мәзір)"
+msgstr "Қолданба мәзірлері (Жалпы мәзір)"
 
 #: panel-plugin/indicator-dialog.c:52 panel-plugin/indicator-dialog.c:53
 msgid "Session Management"
@@ -91,12 +91,12 @@ msgstr "Тазарту"
 
 #: panel-plugin/indicator-dialog.c:426
 msgid "Are you sure you want to clear the list of known indicators?"
-msgstr "Белгілі индикаторлар тізімін тазартуды шынымен қалайсыз ба?"
+msgstr "Белгілі индикаторлар тізімін тазарту керек пе?"
 
 #: panel-plugin/indicator-dialog.c:556
 #, c-format
 msgid "Unable to open the following url: %s"
-msgstr "Келесі url-ды ашу мүмкін емес: %s"
+msgstr "Мына URL адресін ашу мүмкін емес: %s"
 
 #: panel-plugin/indicator-dialog.glade:27
 msgid "Indicators"
@@ -132,11 +132,11 @@ msgstr "Мүмкін болған жағдайда индикатор батыр
 
 #: panel-plugin/indicator-dialog.glade:158
 msgid "Appearance"
-msgstr "Сыртқы түрі"
+msgstr "Сыртқы көрініс"
 
 #: panel-plugin/indicator-dialog.glade:191
 msgid "Hide indicators by default"
-msgstr "Индикаторларды әдепкі бойынша жасыру"
+msgstr "Индикаторларды бастапқыда жасыру"
 
 #: panel-plugin/indicator-dialog.glade:195
 msgid ""
@@ -174,7 +174,7 @@ msgstr "Белгілі индикаторларды _тазарту"
 
 #: panel-plugin/indicator-dialog.glade:367
 msgid "Resets the list of indicators and their visibility settings."
-msgstr "Индикаторлар тізімін және олардың көріну параметрлерін ысырады."
+msgstr "Индикаторлар тізімі мен көріну баптауларын бастапқы күйге келтіреді."
 
 #: panel-plugin/indicator-dialog.glade:392
 msgid "Known Indicators"
