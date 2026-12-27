@@ -547,7 +547,7 @@ indicator_dialog_help_button_clicked (IndicatorDialog *dialog,
 #endif
 
   if (G_UNLIKELY (!result))
-    g_warning (_("Unable to open the following url: %s"), PLUGIN_WEBSITE);
+    g_warning ("Unable to open the following url: %s", PLUGIN_WEBSITE);
 }
 
 
