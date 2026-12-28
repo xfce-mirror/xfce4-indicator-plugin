@@ -1,0 +1,176 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-panel-plugins.xfce4-indicator-plugin package.
+# 
+# Translators:
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfce Panel Plugins\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-12-28 01:00+0100\n"
+"PO-Revision-Date: 2013-07-03 19:02+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Latin (http://app.transifex.com/xfce/xfce-panel-plugins/language/la/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: la\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: panel-plugin/indicator.desktop.in.in:5
+msgid "Indicator Plugin"
+msgstr "Īnsertum indicātōrum"
+
+#: panel-plugin/indicator.desktop.in.in:6 panel-plugin/indicator.c:182
+msgid ""
+"Provides a panel area for Unity indicators. Indicators allow applications "
+"and system services to display their status and interact with the user."
+msgstr "Praebet āream tabulae indicātōribus Unity. Indicātōrēs permittunt ut applicātiōnēs et ministeria systēmatis statum suum ostendant et cum ūsōre commūnicent."
+
+#. raw name,                           pretty name,
+#. icon-name(?)
+#: panel-plugin/indicator-dialog.c:45
+msgid "Application Indicators"
+msgstr "Indicātōrēs applicātiōnum"
+
+#: panel-plugin/indicator-dialog.c:46 panel-plugin/indicator-dialog.c:47
+msgid "Sound Menu"
+msgstr "Index sonī"
+
+#: panel-plugin/indicator-dialog.c:48
+msgid "Printers Menu"
+msgstr "Index impressōriōrum"
+
+#: panel-plugin/indicator-dialog.c:49 panel-plugin/indicator-dialog.c:50
+msgid "Power Management"
+msgstr "Administrātiō energiae"
+
+#: panel-plugin/indicator-dialog.c:51
+msgid "Application Menus (Global Menu)"
+msgstr "Indicēs applicātiōnum (Index commūnis)"
+
+#: panel-plugin/indicator-dialog.c:52 panel-plugin/indicator-dialog.c:53
+msgid "Session Management"
+msgstr "Administrātiō sessiōnis"
+
+#: panel-plugin/indicator-dialog.c:54 panel-plugin/indicator-dialog.c:55
+msgid "Messaging Menu"
+msgstr "Index nūntiōrum"
+
+#: panel-plugin/indicator-dialog.c:56 panel-plugin/indicator-dialog.c:57
+msgid "Date and Time"
+msgstr "Diēs et tempus"
+
+#: panel-plugin/indicator-dialog.c:58 panel-plugin/indicator-dialog.c:59
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: panel-plugin/indicator-dialog.c:60
+msgid "Sync Menu"
+msgstr "Index synchronizātiōnis"
+
+#: panel-plugin/indicator-dialog.c:61
+msgid "Keyboard"
+msgstr "Clāviātūra"
+
+#: panel-plugin/indicator-dialog.c:62
+msgid "Location"
+msgstr "Locus"
+
+#: panel-plugin/indicator-dialog.c:63
+msgid "Network"
+msgstr "Rēte"
+
+#: panel-plugin/indicator-dialog.c:64
+msgid "Workrave"
+msgstr "Workrave"
+
+#: panel-plugin/indicator-dialog.c:419
+msgid "Clear"
+msgstr "Pūrgā"
+
+#: panel-plugin/indicator-dialog.c:420
+msgid "Are you sure you want to clear the list of known indicators?"
+msgstr "Certusne es? Vīsne pūrgāre indicem cōgnitōrum indicātōrum?"
+
+#: panel-plugin/indicator-dialog.glade:27
+msgid "Indicators"
+msgstr "Indicātōrēs"
+
+#: panel-plugin/indicator-dialog.glade:107
+msgid "Arrange indicators in a single row"
+msgstr "Ōrdinā indicātorēs in ūnā līneā"
+
+#: panel-plugin/indicator-dialog.glade:111
+msgid ""
+"If enabled, ensure that the indicators are laid out in a single row or "
+"column."
+msgstr "Hāc optiōne indicātōrēs in ūnā līneā aut ūnā columnā ōrdinantur."
+
+#: panel-plugin/indicator-dialog.glade:122
+msgid "Align left in deskbar mode"
+msgstr "Dispōne ad sinistram in modō tabulae laterālis"
+
+#: panel-plugin/indicator-dialog.glade:126
+msgid ""
+"Controls the indicator button layout when the panel is in a Deskbar mode. "
+"Possible choices are \"centered\" or \"aligned left\"."
+msgstr "Haec optiō dispositiōnem bullārum indicātōrum in modō tabulae laterālis regit. Sēligere potes \"in mediō\" aut \"ad sinistram\"."
+
+#: panel-plugin/indicator-dialog.glade:137
+msgid "Square icons"
+msgstr "Īconēs quadrātae"
+
+#: panel-plugin/indicator-dialog.glade:141
+msgid "Indicator buttons will take a square when it's possible."
+msgstr "Bullae indicātōrum quadrātae erunt, sī fierī potest."
+
+#: panel-plugin/indicator-dialog.glade:158
+msgid "Appearance"
+msgstr "Aspectus"
+
+#: panel-plugin/indicator-dialog.glade:191
+msgid "Hide indicators by default"
+msgstr "Cēlā indicātorēs nisi aliter cōnstitūtum est"
+
+#: panel-plugin/indicator-dialog.glade:195
+msgid ""
+"When enabled, only indicators marked \"Visible\" are shown. Otherwise, all "
+"indicators not marked \"Hidden\" are displayed."
+msgstr "Hāc optiōne sōlī indicātōrēs quī notā \"Vīsibilis\" signātī sunt ostenduntur. Aliter omnēs indicātōrēs ostenduntur nisi notā \"Cēlātus\" signātī sunt."
+
+#: panel-plugin/indicator-dialog.glade:239
+msgid "Indicator"
+msgstr "Indicātor"
+
+#: panel-plugin/indicator-dialog.glade:251
+msgid "Hidden"
+msgstr "Cēlātus"
+
+#: panel-plugin/indicator-dialog.glade:262
+msgid "Visible"
+msgstr "Vīsibilis"
+
+#: panel-plugin/indicator-dialog.glade:291
+msgid "Move the selected indicator one row up."
+msgstr "Movē indicātōrem sēlectum ūnā līneā sūrsum."
+
+#: panel-plugin/indicator-dialog.glade:311
+msgid "Move the selected indicator one row down."
+msgstr "Movē indicātōrem sēlectum ūnā līneā dēorsum."
+
+#: panel-plugin/indicator-dialog.glade:344
+msgid "<i>Please restart the panel for visibility changes to take effect.</i>"
+msgstr "<i>Quaesō, reīnitiā tabulam. Tum novae optiōnēs dē indicātōribus ostendendīs aut cēlandīs valēbunt.</i>"
+
+#: panel-plugin/indicator-dialog.glade:363
+msgid "C_lear known indicators"
+msgstr "_Pūrgā cōgnitōs indicātōrēs"
+
+#: panel-plugin/indicator-dialog.glade:367
+msgid "Resets the list of indicators and their visibility settings."
+msgstr "Restituit indicem indicātōrum et optiōnēs ad eōs ostendendōs aut cēlandōs."
+
+#: panel-plugin/indicator-dialog.glade:392
+msgid "Known Indicators"
+msgstr "Cōgnitī indicātōrēs"
