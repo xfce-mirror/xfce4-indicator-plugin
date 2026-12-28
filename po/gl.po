@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2025-07-18 11:06+0200\n"
+"POT-Creation-Date: 2026-12-28 01:00+0100\n"
 "PO-Revision-Date: 2013-07-03 19:02+0000\n"
 "Last-Translator: Daniel Muñiz Fontoira <dani@damufo.eu>, 2018-2019\n"
 "Language-Team: Galician (http://app.transifex.com/xfce/xfce-panel-plugins/language/gl/)\n"
@@ -24,7 +24,7 @@ msgstr ""
 msgid "Indicator Plugin"
 msgstr "Engadido de indicadores"
 
-#: panel-plugin/indicator.desktop.in.in:6 panel-plugin/indicator.c:178
+#: panel-plugin/indicator.desktop.in.in:6 panel-plugin/indicator.c:182
 msgid ""
 "Provides a panel area for Unity indicators. Indicators allow applications "
 "and system services to display their status and interact with the user."
@@ -88,18 +88,13 @@ msgstr "Rede"
 msgid "Workrave"
 msgstr "Workrave"
 
-#: panel-plugin/indicator-dialog.c:425
+#: panel-plugin/indicator-dialog.c:419
 msgid "Clear"
 msgstr "Limpar"
 
-#: panel-plugin/indicator-dialog.c:426
+#: panel-plugin/indicator-dialog.c:420
 msgid "Are you sure you want to clear the list of known indicators?"
 msgstr "Desexa realmente limpar a lista de indicadores coñecidos?"
-
-#: panel-plugin/indicator-dialog.c:556
-#, c-format
-msgid "Unable to open the following url: %s"
-msgstr "Non se puido abrir o URL seguinte: %s"
 
 #: panel-plugin/indicator-dialog.glade:27
 msgid "Indicators"
