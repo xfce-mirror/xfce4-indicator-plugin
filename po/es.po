@@ -8,14 +8,14 @@
 # Adolfo Jayme Barrientos, 2014
 # Ignacio Poggi <ignaciop.3@gmail.com>, 2020
 # mc <correomc2000-ing@yahoo.es>, 2013
-# Pablo Lezaeta Reyes <prflr88@gmail.com>, 2013-2014
-# Pablo Lezaeta Reyes <prflr88@gmail.com>, 2017
+# prflr88 <prflr88@gmail.com>, 2013-2014
+# prflr88 <prflr88@gmail.com>, 2017
 # Toni Estévez <toni.estevez@gmail.com>, 2021
 msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Panel Plugins\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2025-07-18 11:06+0200\n"
+"POT-Creation-Date: 2026-12-28 01:00+0100\n"
 "PO-Revision-Date: 2013-07-03 19:02+0000\n"
 "Last-Translator: Toni Estévez <toni.estevez@gmail.com>, 2021\n"
 "Language-Team: Spanish (http://app.transifex.com/xfce/xfce-panel-plugins/language/es/)\n"
@@ -29,7 +29,7 @@ msgstr ""
 msgid "Indicator Plugin"
 msgstr "Indicadores"
 
-#: panel-plugin/indicator.desktop.in.in:6 panel-plugin/indicator.c:178
+#: panel-plugin/indicator.desktop.in.in:6 panel-plugin/indicator.c:182
 msgid ""
 "Provides a panel area for Unity indicators. Indicators allow applications "
 "and system services to display their status and interact with the user."
@@ -93,18 +93,13 @@ msgstr "Red"
 msgid "Workrave"
 msgstr "Workrave"
 
-#: panel-plugin/indicator-dialog.c:425
+#: panel-plugin/indicator-dialog.c:419
 msgid "Clear"
 msgstr "Borrar"
 
-#: panel-plugin/indicator-dialog.c:426
+#: panel-plugin/indicator-dialog.c:420
 msgid "Are you sure you want to clear the list of known indicators?"
 msgstr "¿Seguro que quiere borrar la lista de indicadores conocidos?"
-
-#: panel-plugin/indicator-dialog.c:556
-#, c-format
-msgid "Unable to open the following url: %s"
-msgstr "No se puede abrir el URL siguiente: %s"
 
 #: panel-plugin/indicator-dialog.glade:27
 msgid "Indicators"
